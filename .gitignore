@@ -1,0 +1,136 @@
+
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+service-account*.json
+
+# ==========================================
+# PYTHON VIRTUAL ENVIRONMENTS
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# PYTHON CACHE & COMPILED FILES
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+
+# ==========================================
+# PACKAGING & BUILD ARTIFACTS
+# ==========================================
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ==========================================
+# IDE & EDITOR
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# LOGS & RUNTIME FILES
+# ==========================================
+*.log
+logs/
+*.pid
+*.seed
+
+# ==========================================
+# TESTING & COVERAGE
+# ==========================================
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+test-results/
+
+# ==========================================
+# NOTEBOOKS
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# LOCAL DATABASES
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# AI / ML MODEL ARTIFACTS
+# ==========================================
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.safetensors
+models/
+checkpoints/
+
+# ==========================================
+# DATASETS & GENERATED DOCUMENTS
+# ==========================================
+data/raw/
+data/processed/
+uploads/
+downloads/
+*.pdf
+*.csv
+*.parquet
+
+# ==========================================
+# STREAMLIT
+# ==========================================
+.streamlit/secrets.toml
+
+# ==========================================
+# DOCKER / LOCAL DEVELOPMENT
+# ==========================================
+.docker/
+docker-compose.override.yml
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+*.tmp
+*.bak
+*.temp
+.cache/
+tmp/
+temp/
